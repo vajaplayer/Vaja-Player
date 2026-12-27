@@ -1,12 +1,14 @@
 # Vaja Player
 
-An IPTV player for Fire Stick, Google TV, Android and Windows. Bring your own login from your provider. Vaja doesn't come with any channels.
+An IPTV player for Fire Stick, Google TV, iPhone, iPad, Android and Windows. Bring your own login from your provider. Vaja doesn't come with any channels.
 
 **Website: [vajaplayer.com](https://vajaplayer.com)**
 
 **[Download for Fire Stick and Android](https://github.com/vajaplayer/Vaja-Player/releases/latest/download/Vaja.apk)**
 
 **[Download for Windows](https://github.com/vajaplayer/Vaja-Player/releases/latest/download/Vaja-Player-Setup.exe)**
+
+**[Open on iPhone or iPad](https://vajaplayer.com/web.html)**
 
 **Downloader code: 9256175**
 
@@ -22,6 +24,14 @@ An IPTV player for Fire Stick, Google TV, Android and Windows. Bring your own lo
 1. Tap the Fire Stick and Android link above.
 2. Open the file. If your phone asks, allow your browser to install apps.
 3. Tap Install.
+
+## iPhone or iPad
+
+1. In Safari, open **vajaplayer.com/web.html**.
+2. Tap the Share button, then Add to Home Screen.
+3. Open Vaja from your Home Screen, then add your login there.
+
+Your provider's address has to work with https://. Live TV plays in Vaja. Movies and series play in VLC, a free app from the App Store.
 
 ## Windows 10 or 11
 
