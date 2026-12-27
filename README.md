@@ -2,7 +2,7 @@
 
 An IPTV player for Fire Stick, Google TV, Android and Windows. Bring your own login from your provider. Vaja doesn't come with any channels.
 
-**Website: [vajaplayer.github.io](https://vajaplayer.github.io)**
+**Website: [vajaplayer.com](https://vajaplayer.com)**
 
 **[Download for Fire Stick and Android](https://github.com/vajaplayer/Vaja-Player/releases/latest/download/Vaja.apk)**
 
